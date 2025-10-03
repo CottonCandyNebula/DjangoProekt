@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>{% block title %}Default title{% endblock title %}</title>
+     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+<style>
+    body {height: 100%;}
+    #contentbody {
+    padding-bottom: 90px;
+    }
+    #blockmap {
+                position: relative;
+                display: flex;
+                width: 600px;
+	            height: 600px;
+                flex-direction: column;
+                flex-wrap: nowrap;
+                justify-content: center;
+                align-items: center;
+                }
+</style>
+</head>
+<body>
+    <!-- <div><a href="/">Главная</a> | <a href="/contacts">Контакты</a> | <a href="/map">Карта Мошково</a> | <a href="/form1">Форма 1</a> | <a href="/form2">Форма 2</a></div> -->
+    <!-- <h1>{% block header %}{% endblock header %}</h1> -->
+    {% include "header.html" %}
+    <div id="contentbody">{% block content%}{% endblock content %}</div>
+    {% include "footer.html" %}
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&display=swap');
+    .main_text h2 {
+    font-family: 'Comfortaa';
+    font-weight: Black;
+    margin-left:5%;
+    margin-bottom: 2%;}
+
+    .main_text p {
+    font-family: 'Comfortaa';
+    font-size: 18px;
+    margin-left: 5%;
+    }
+</style>
+</head>
+{% extends "base.html" %}
+{% block title %}Home{% endblock title %}
+{% block content %}
+<body>
+<div class="main_text">
+    <h2> Главная</h2>
+    <p> Административный район НСО: Мошковский район</p>
+    <p> Административный центр: посёлок городского типа Мошково</p>
+    <p> Группа: ФИ101</p>
+    <p> Студентка: Курбатова Е.Д.</p>
+    <p> Проверила: Павлова А.И., 2023</p>
+</div>
+</body>
+{% endblock content %}
+{% include "footer.html" %}
+</html>

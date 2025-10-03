@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&display=swap');
+    .contact_text {margin-bottom: 5%;}
+
+    .contact_text h2 {
+    font-family: 'Comfortaa';
+    font-weight: Black;
+    margin-left:5%;
+    }
+
+    .contact_text p {
+    font-family: 'Comfortaa';
+    font-size: 17px;
+    margin-left: 5%;
+    }
+    body {height: 100%;}
+</style>
+</head>
+{% extends "base.html" %}
+{% block title %}Contacts{% endblock title %}
+{% block content %}
+<body>
+<div class="contact_text">
+    <h2> Контакты</h2>
+    <p>Телефон: +12345677890</p>
+    <p>Email: admin@admin.com</p>
+</div>
+ {% endblock content %}
+{% include "footer.html" %}
+</body>

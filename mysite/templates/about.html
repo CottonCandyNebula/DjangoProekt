@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&display=swap');
+    .main_text h2 {
+    font-family: 'Comfortaa';
+    font-weight: Black;
+    margin-left:5%;
+    }
+
+    .main_text p {
+    font-family: 'Comfortaa';
+    font-size: 18px;
+    margin-left: 5%;
+    }
+</style>
+</head>
+{% extends "base.html" %}
+{% block title %}Home{% endblock title %}
+{% block content %}
+<body>
+<div class="main_text">
+    <h2>Первое Приложение Django</h2>
+    <p>Дисциплина: Геоинформационные системы и технологии</p>
+    <p>Группа: ФИ101</p>
+    <p>Год поступления: 2021</p>
+    <p>ФИО студентки: Курбатова Екатерина Дмитриевна</p>
+    <p>Номер варианта: -</p>
+    <p>Проверила: Павлова А.И.</p>
+</div>
+</body>>
+{% endblock content %}
+{% include "footer.html" %}
+</html>

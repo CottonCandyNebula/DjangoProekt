@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form2</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&display=swap');
+        .i-am-centered {
+            margin: auto;
+            max-width: 300px;
+            padding-top: 2%;
+            padding-bottom: 2%;
+            font-family: 'Comfortaa';
+            font-size: 16px;
+        }
+        label {margin: 5px 10px 5px 0px; width:300px;}
+         #send {
+        color:#FFFFFF;
+        display:block;
+        cursor:pointer;
+        padding:15px 30px;
+        font-size:1.2em;
+        border:solid 1px #F9F9F9;
+        border-radius:5px;
+        background:#1abc9c;
+        width:150px;
+        margin-top: 15px;
+        margin-bottom:20px;
+        text-align: center;
+        }
+        #messagestyle {
+        display:inline-block;
+        color:#676767;
+        width:300px;
+        margin-bottom:10px;
+        border:1px solid #CCC;
+        padding:5px 9px;
+        font-size:14px!important;
+        line-height:1.4em;
+        height:80px;
+
+        }
+    </style>
+</head>
+<body>
+    {% include "header.html" %}
+    <div class="i-am-centered">
+        <form method="POST">
+            {% csrf_token %}
+            <div class="form-group">
+                <label>Имя </label>
+                {{ form.first_name }}
+            </div>
+            <div class="form-group">
+                <label>Фамилия </label>
+                {{ form.last_name }}
+            </div>
+            <div class="form-group">
+                <label>Возраст</label>
+                {{ form.age }}
+            </div>
+            <div class="form-group">
+                <label>Пароль</label>
+                {{ form.password }}
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                {{ form.email }}
+            </div>
+            <label>Обратная связь</label>
+            <div class="form-group">
+                {{ form.message }}
+            </div>
+            <button type="submit" class="btn btn-primary" id="send">Submit</button>
+        </form>
+    </div>
+    {% include "footer.html" %}
+</body>
+</html>
